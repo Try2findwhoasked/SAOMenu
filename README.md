@@ -1,5 +1,11 @@
 # SAO Menu(SAO 菜单)
 
+## 从这里开始
+
+[文档目录](docs/README.md)
+
+本仓库是与 SAOMOD Rewrite beta1.1 配套的 Minecraft 1.20.1 客户端菜单 fork。安装和所需版本见 [beta1.1 集成说明](#beta11--saomod-rewrite-集成分支)。构建和界面校验方法见[开发](#开发)。
+
 ## beta1.1 · SAOMOD Rewrite 集成分支
 
 本仓库 fork 自 [ovo669/SAOMenu](https://github.com/ovo669/SAOMenu)，用于维护
